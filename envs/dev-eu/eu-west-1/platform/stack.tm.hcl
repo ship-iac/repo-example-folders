@@ -6,5 +6,5 @@ stack {
 }
 
 globals {
-  version = "20"
+  version = "41"
 }
